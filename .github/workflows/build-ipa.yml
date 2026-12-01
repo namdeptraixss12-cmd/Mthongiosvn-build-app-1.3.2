@@ -1,0 +1,24 @@
+name: Build Mthongiosvn IPA
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build IPA via build.sh
+        run: |
+          chmod +x build.sh
+          ./build.sh
+
+      - name: Upload IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Mthongiosvn-1.3.1-ipa
+          path: Mthongiosvn.ipa
