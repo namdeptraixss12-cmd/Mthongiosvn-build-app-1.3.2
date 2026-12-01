@@ -1,1 +1,168 @@
-
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		A00000000000000000000001 /* Mthongiosvn.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Mthongiosvn.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000010000000000001000 /* MthongiosvnApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Mthongiosvn/MthongiosvnApp.swift"; sourceTree = "<group>"; };
+		A10000010000000000001001 /* KeyBypass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Mthongiosvn/Models/KeyBypass.swift"; sourceTree = "<group>"; };
+		A10000010000000000001002 /* KeyBypassHooks.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Mthongiosvn/Exploitation/KeyBypassHooks.h"; sourceTree = "<group>"; };
+		A10000010000000000001003 /* KeyBypassHooks.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "Mthongiosvn/Exploitation/KeyBypassHooks.m"; sourceTree = "<group>"; };
+		A10000010000000000001004 /* Mthongiosvn-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Mthongiosvn/Mthongiosvn-Bridging-Header.h"; sourceTree = "<group>"; };
+		A10000010000000000001005 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Mthongiosvn/Assets.xcassets"; sourceTree = "<group>"; };
+		A10000010000000000001011 /* Color++.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Mthongiosvn/Extensions/Color++.swift"; sourceTree = "<group>"; };
+		A10000010000000000001012 /* CreditsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Mthongiosvn/UI/CreditsView.swift"; sourceTree = "<group>"; };
+		A10000010000000000001013 /* LogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Mthongiosvn/UI/LogView.swift"; sourceTree = "<group>"; };
+		A10000010000000000001014 /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Mthongiosvn/UI/MainView.swift"; sourceTree = "<group>"; };
+		A10000010000000000001015 /* MenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Mthongiosvn/UI/MenuView.swift"; sourceTree = "<group>"; };
+		A10000010000000000001016 /* PersistenceHelperView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Mthongiosvn/UI/PersistenceHelperView.swift"; sourceTree = "<group>"; };
+		A10000010000000000001017 /* PopupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Mthongiosvn/UI/PopupView.swift"; sourceTree = "<group>"; };
+		A10000010000000000001018 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Mthongiosvn/UI/SettingsView.swift"; sourceTree = "<group>"; };
+		A10000010000000000001019 /* TrollHelperOTAView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Mthongiosvn/UI/TrollHelperOTAView.swift"; sourceTree = "<group>"; };
+		A10000010000000000001020 /* UnsandboxView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Mthongiosvn/UI/UnsandboxView.swift"; sourceTree = "<group>"; };
+		A10000010000000000001021 /* Defaults.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Mthongiosvn/Models/Defaults.swift"; sourceTree = "<group>"; };
+		A10000010000000000001022 /* Device.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Mthongiosvn/Models/Device.swift"; sourceTree = "<group>"; };
+		A10000010000000000001023 /* InstalledApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Mthongiosvn/Models/InstalledApp.swift"; sourceTree = "<group>"; };
+		A10000010000000000001024 /* Logger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Mthongiosvn/Models/Logger.swift"; sourceTree = "<group>"; };
+		A10000010000000000001025 /* escalate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Mthongiosvn/Installer/escalate.h"; sourceTree = "<group>"; };
+		A10000010000000000001026 /* escalate.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "Mthongiosvn/Installer/escalate.c"; sourceTree = "<group>"; };
+		A10000010000000000001027 /* install.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Mthongiosvn/Installer/install.h"; sourceTree = "<group>"; };
+		A10000010000000000001028 /* install.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "Mthongiosvn/Installer/install.m"; sourceTree = "<group>"; };
+		A10000010000000000001029 /* remount.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Mthongiosvn/Installer/remount.h"; sourceTree = "<group>"; };
+		A10000010000000000001030 /* remount.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "Mthongiosvn/Installer/remount.m"; sourceTree = "<group>"; };
+		A10000010000000000001031 /* run.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Mthongiosvn/Installer/run.h"; sourceTree = "<group>"; };
+		A10000010000000000001032 /* run.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "Mthongiosvn/Installer/run.m"; sourceTree = "<group>"; };
+		A10000010000000000001033 /* update.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Mthongiosvn/Installer/update.h"; sourceTree = "<group>"; };
+		A10000010000000000001034 /* update.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "Mthongiosvn/Installer/update.m"; sourceTree = "<group>"; };
+		A10000010000000000001035 /* Extract.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Mthongiosvn/Installer/Extract.swift"; sourceTree = "<group>"; };
+		A10000010000000000001036 /* Installation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Mthongiosvn/Installer/Installation.swift"; sourceTree = "<group>"; };
+		A10000010000000000001037 /* Update.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Mthongiosvn/Installer/Update.swift"; sourceTree = "<group>"; };
+		A10000010000000000001038 /* AVAudioSession.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Mthongiosvn/Exploitation/AVAudioSession.h"; sourceTree = "<group>"; };
+		A10000010000000000001039 /* AVAudioSession.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "Mthongiosvn/Exploitation/AVAudioSession.m"; sourceTree = "<group>"; };
+		A10000010000000000001040 /* AVPlayerItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Mthongiosvn/Exploitation/AVPlayerItem.h"; sourceTree = "<group>"; };
+		A10000010000000000001041 /* AVPlayerItem.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "Mthongiosvn/Exploitation/AVPlayerItem.m"; sourceTree = "<group>"; };
+		A10000010000000000001042 /* AVPlayer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Mthongiosvn/Exploitation/AVPlayer.h"; sourceTree = "<group>"; };
+		A10000010000000000001043 /* AVPlayer.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "Mthongiosvn/Exploitation/AVPlayer.m"; sourceTree = "<group>"; };
+		A10000010000000000001044 /* patchfinder.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Mthongiosvn/patchfinder/patchfinder.h"; sourceTree = "<group>"; };
+		A10000010000000000001045 /* patchfinder.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "Mthongiosvn/patchfinder/patchfinder.c"; sourceTree = "<group>"; };
+		A10000010000000000001046 /* external.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Mthongiosvn/External/include/external.h"; sourceTree = "<group>"; };
+		A10000010000000000001048 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Mthongiosvn/Resources/Info.plist"; sourceTree = "<group>"; };
+		B20000020000000000001000 /* MthongiosvnApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000010000000000001000 /* MthongiosvnApp.swift */; };
+		B20000020000000000001001 /* KeyBypass.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000010000000000001001 /* KeyBypass.swift */; };
+		B20000020000000000001003 /* KeyBypassHooks.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000010000000000001003 /* KeyBypassHooks.m */; };
+		B20000020000000000001005 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10000010000000000001005 /* Assets.xcassets */; };
+		B20000020000000000001011 /* Color++.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000010000000000001011 /* Color++.swift */; };
+		B20000020000000000001012 /* CreditsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000010000000000001012 /* CreditsView.swift */; };
+		B20000020000000000001013 /* LogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000010000000000001013 /* LogView.swift */; };
+		B20000020000000000001014 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000010000000000001014 /* MainView.swift */; };
+		B20000020000000000001015 /* MenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000010000000000001015 /* MenuView.swift */; };
+		B20000020000000000001016 /* PersistenceHelperView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000010000000000001016 /* PersistenceHelperView.swift */; };
+		B20000020000000000001017 /* PopupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000010000000000001017 /* PopupView.swift */; };
+		B20000020000000000001018 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000010000000000001018 /* SettingsView.swift */; };
+		B20000020000000000001019 /* TrollHelperOTAView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000010000000000001019 /* TrollHelperOTAView.swift */; };
+		B20000020000000000001020 /* UnsandboxView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000010000000000001020 /* UnsandboxView.swift */; };
+		B20000020000000000001021 /* Defaults.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000010000000000001021 /* Defaults.swift */; };
+		B20000020000000000001022 /* Device.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000010000000000001022 /* Device.swift */; };
+		B20000020000000000001023 /* InstalledApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000010000000000001023 /* InstalledApp.swift */; };
+		B20000020000000000001024 /* Logger.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000010000000000001024 /* Logger.swift */; };
+		B20000020000000000001026 /* escalate.c in Sources */ = {isa = PBXBuildFile; fileRef = A10000010000000000001026 /* escalate.c */; };
+		B20000020000000000001028 /* install.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000010000000000001028 /* install.m */; };
+		B20000020000000000001030 /* remount.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000010000000000001030 /* remount.m */; };
+		B20000020000000000001032 /* run.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000010000000000001032 /* run.m */; };
+		B20000020000000000001034 /* update.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000010000000000001034 /* update.m */; };
+		B20000020000000000001035 /* Extract.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000010000000000001035 /* Extract.swift */; };
+		B20000020000000000001036 /* Installation.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000010000000000001036 /* Installation.swift */; };
+		B20000020000000000001037 /* Update.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000010000000000001037 /* Update.swift */; };
+		B20000020000000000001039 /* AVAudioSession.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000010000000000001039 /* AVAudioSession.m */; };
+		B20000020000000000001041 /* AVPlayerItem.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000010000000000001041 /* AVPlayerItem.m */; };
+		B20000020000000000001043 /* AVPlayer.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000010000000000001043 /* AVPlayer.m */; };
+		B20000020000000000001045 /* patchfinder.c in Sources */ = {isa = PBXBuildFile; fileRef = A10000010000000000001045 /* patchfinder.c */; };
+		C00000000000000000000001 /* Build configuration list */ = {isa = XCConfigurationList; buildConfigurations = (D00000000000000000000001 /* Release */,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		C00000000000000000000002 /* Build configuration list */ = {isa = XCConfigurationList; buildConfigurations = (D00000000000000000000001 /* Release */,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		D00000000000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				INFOPLIST_FILE = "Mthongiosvn/Resources/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = "16.0";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.apple.mobile.MobileHouseArrest";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OBJC_BRIDGING_HEADER = "Mthongiosvn/Mthongiosvn-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		G00000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A10000010000000000001000, A10000010000000000001001, A10000010000000000001002,
+				A10000010000000000001003, A10000010000000000001004, A10000010000000000001005,
+				A10000010000000000001011, A10000010000000000001012, A10000010000000000001013,
+				A10000010000000000001014, A10000010000000000001015, A10000010000000000001016,
+				A10000010000000000001017, A10000010000000000001018, A10000010000000000001019,
+				A10000010000000000001020, A10000010000000000001021, A10000010000000000001022,
+				A10000010000000000001023, A10000010000000000001024, A10000010000000000001025,
+				A10000010000000000001026, A10000010000000000001027, A10000010000000000001028,
+				A10000010000000000001029, A10000010000000000001030, A10000010000000000001031,
+				A10000010000000000001032, A10000010000000000001033, A10000010000000000001034,
+				A10000010000000000001035, A10000010000000000001036, A10000010000000000001037,
+				A10000010000000000001038, A10000010000000000001039, A10000010000000000001040,
+				A10000010000000000001041, A10000010000000000001042, A10000010000000000001043,
+				A10000010000000000001044, A10000010000000000001045, A10000010000000000001046,
+				A10000010000000000001048
+			);
+			sourceTree = "<group>";
+		};
+		P00000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B20000020000000000001000, B20000020000000000001001, B20000020000000000001003,
+				B20000020000000000001011, B20000020000000000001012, B20000020000000000001013,
+				B20000020000000000001014, B20000020000000000001015, B20000020000000000001016,
+				B20000020000000000001017, B20000020000000000001018, B20000020000000000001019,
+				B20000020000000000001020, B20000020000000000001021, B20000020000000000001022,
+				B20000020000000000001023, B20000020000000000001024, B20000020000000000001026,
+				B20000020000000000001028, B20000020000000000001030, B20000020000000000001032,
+				B20000020000000000001034, B20000020000000000001035, B20000020000000000001036,
+				B20000020000000000001037, B20000020000000000001039, B20000020000000000001041,
+				B20000020000000000001043, B20000020000000000001045
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		P00000000000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (B20000020000000000001005);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		R00000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			buildConfigurationList = C00000000000000000000001;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base);
+			mainGroup = G00000000000000000000001;
+			productRefGroup = G00000000000000000000001;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (T00000000000000000000001);
+		};
+		T00000000000000000000001 /* Mthongiosvn */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C00000000000000000000002;
+			buildPhases = (P00000000000000000000001, P00000000000000000000002);
+			buildRules = ();
+			dependencies = ();
+			name = "Mthongiosvn";
+			productName = "Mthongiosvn";
+			productReference = A00000000000000000000001;
+			productType = "com.apple.product-type.application";
+		};
+	};
+	rootObject = R00000000000000000000001 /* Project object */;
+}
